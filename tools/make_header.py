@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 TEXT = "Alok Aeri"
-# any bold sans works; Inter Display Bold is what the committed SVGs use
-FONT = os.environ.get("HEADER_FONT", "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf")
+# any bold sans works; Inter Display Black is what the committed SVGs use
+FONT = os.environ.get("HEADER_FONT", "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf")
 
 COLS, ROWS = 108, 13          # character grid
 CW, CH = 8, 15                # cell width / line height in px (forces the grid)
@@ -41,14 +41,14 @@ final = [[" "] * COLS for _ in range(ROWS)]
 name_cells = []
 for y in range(ROWS):
     for x in range(COLS):
-        v = px[x, y] / 255
+        v = (px[x, y] / 255) ** 0.6   # lift mid-tones so strokes read as solid
         if v > 0.08:
             final[y][x] = RAMP[min(len(RAMP) - 1, 1 + int(v * (len(RAMP) - 1)))]
             name_cells.append((x, y))
 
 # 2. a sparse star field in the empty space (astronomy, his world)
 occupied = {(x, y) for x, y in name_cells}
-near = {(x + dx, y + dy) for x, y in occupied for dx in (-2, -1, 0, 1, 2) for dy in (-1, 0, 1)}
+near = {(x + dx, y + dy) for x, y in occupied for dx in range(-4, 5) for dy in (-1, 0, 1)}
 stars = []
 for y in range(ROWS):
     for x in range(COLS):
