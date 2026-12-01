@@ -1,227 +1,115 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:58A6FF&height=180&section=header&text=ALOK%20AERI&fontSize=68&fontColor=ffffff&fontAlignY=45&animation=fadeIn&fontAlign=50" width="100%" alt="Alok Aeri"/>
-</div>
-
-<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/tagline-light.svg">
-    <img src="assets/tagline-light.svg" width="860" alt="AI / ML Engineer · Researcher · Builder — Agentic AI, Multi-Agent Systems, Hybrid RAG; open to AI/ML roles and research internships"/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" width="864" alt="Alok Aeri, drawn in ASCII characters that settle into place on a field of stars"/>
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://hits.sh/github.com/Nick-Prism/Nick-Prism/">
-    <img src="https://hits.sh/github.com/Nick-Prism/Nick-Prism.svg?style=for-the-badge&label=Profile%20views&color=58A6FF&labelColor=161b22" alt="Profile views"/>
-  </a>
+  AI/ML engineer and researcher. Multi-agent systems, hybrid RAG and knowledge graphs.
 </p>
 
 ---
 
-## About Me
+## About
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td width="58%" valign="top">
+Final-year CS student at BMS College of Engineering, Bangalore (GPA 9.31). I build multi-agent AI systems: getting language models to coordinate, make decisions and act with real autonomy.
 
-I'm drawn to problems that **don't have clean answers yet.**
+I've shipped production AI systems at **QuickInsights** and **Samsung PRISM**, built multi-agent pipelines on LangGraph and GCP, fine-tuned models on Vertex AI, and designed RAG pipelines on BigQuery and Neo4j.
 
-Final year CS student at BMS College of Engineering (GPA: 9.31), building multi-agent AI systems, getting language models to coordinate, make decisions, and operate with real autonomy. I've shipped production AI systems at **QuickInsights** and **Samsung PRISM**, built multi-agent pipelines on **LangGraph + GCP**, fine-tuned models on **Vertex AI**, and designed **RAG pipelines** integrated with BigQuery and Neo4j.
+My final-year project is a **hybrid-RAG enterprise AI system** (Qdrant, Neo4j and PostgreSQL with cross-encoder reranking). I've also written a survey and a research paper on enterprise AI systems.
 
-My final-year project is a **hybrid-RAG Enterprise AI System** (Qdrant · Neo4j · PostgreSQL, with cross-encoder reranking), and I'm writing a **survey and a research paper** on enterprise AI systems.
+Outside AI I care about cars and engines, graphic design, astronomy and physics. Whether it's a V10 or a vector DB, I like understanding how it works.
 
-I tend to test limits rather than accept them. Some of my best work came from ignoring what I was *supposed* to do.
-
-Outside AI, I care about **cars & engines, graphic design, astronomy, and physics.**
-*Whether it's a V10 or a Vector DB, I like understanding how things work.*
-
-</td>
-<td width="42%" align="center" valign="middle">
-  <!-- To go back to the old animated GIF, replace the whole picture block below with:
-       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding gif"/> -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/agents-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/agents-light.svg">
-    <img src="assets/agents-light.svg" width="100%" alt="Animated diagram of cooperating AI agents exchanging messages"/>
-  </picture>
-</td>
-</tr>
-</table>
-
-```python
-alok = {
-    "currently" : "Hybrid RAG, agentic architectures & an IEEE survey on enterprise AI",
-    "open_to"   : "AI / ML roles & research internships",
-    "motto"     : "Build systems that learn. Learn systems that matter."
-}
-```
+Open to AI/ML roles and research internships.
 
 ---
 
-## ⚙️ Tech Stack
+## Tech stack
 
-<table width="100%">
-  <tr>
-    <td width="22%"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/>
-      <img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
-      <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C"/>
-      <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>AI / ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
-      <img src="https://img.shields.io/badge/TensorFlow-161b22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"/>
-      <img src="https://img.shields.io/badge/LangGraph-161b22?style=for-the-badge&logo=langgraph&logoColor=ffffff" alt="LangGraph"/>
-      <img src="https://img.shields.io/badge/MCP-161b22?style=for-the-badge&logo=modelcontextprotocol&logoColor=ffffff" alt="MCP"/>
-      <img src="https://img.shields.io/badge/Vertex_AI-161b22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Vertex AI"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Data &amp; Retrieval</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Qdrant-161b22?style=for-the-badge&logo=qdrant&logoColor=DC244C" alt="Qdrant"/>
-      <img src="https://img.shields.io/badge/Neo4j-161b22?style=for-the-badge&logo=neo4j&logoColor=4581C3" alt="Neo4j"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
-      <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-      <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
-      <img src="https://img.shields.io/badge/BigQuery-161b22?style=for-the-badge&logo=googlebigquery&logoColor=669DF6" alt="BigQuery"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Backend &amp; Apps</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js"/>
-      <img src="https://img.shields.io/badge/Streamlit-161b22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"/>
-      <img src="https://img.shields.io/badge/Firebase-161b22?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Cloud &amp; Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Google_Cloud-161b22?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"/>
-      <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/>
-      <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
-      <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Methods</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/RAG-161b22?style=for-the-badge" alt="RAG"/>
-      <img src="https://img.shields.io/badge/Hybrid_Retrieval-161b22?style=for-the-badge" alt="Hybrid Retrieval"/>
-      <img src="https://img.shields.io/badge/Knowledge_Graphs-161b22?style=for-the-badge" alt="Knowledge Graphs"/>
-      <img src="https://img.shields.io/badge/Multi--Agent_Systems-161b22?style=for-the-badge" alt="Multi-Agent Systems"/>
-      <img src="https://img.shields.io/badge/RLHF_%2F_RLMF-161b22?style=for-the-badge" alt="RLHF / RLMF"/>
-      <img src="https://img.shields.io/badge/CNNs-161b22?style=for-the-badge" alt="CNNs"/>
-      <img src="https://img.shields.io/badge/XGBoost-161b22?style=for-the-badge" alt="XGBoost"/>
-    </td>
-  </tr>
-</table>
+| | |
+|---|---|
+| **Languages** | Python, Java, C, JavaScript, TypeScript |
+| **AI / ML** | PyTorch, TensorFlow, LangGraph, MCP, Vertex AI |
+| **Data and retrieval** | Qdrant, Neo4j, PostgreSQL, MongoDB, MySQL, BigQuery |
+| **Backend and apps** | FastAPI, Next.js, Streamlit, Firebase |
+| **Cloud and tools** | Google Cloud, Docker, Git, Linux |
+| **Methods** | RAG, hybrid retrieval, knowledge graphs, multi-agent systems, RLHF / RLMF, CNNs, XGBoost |
 
 ---
 
-## 🔬 Research Interests
+## Research interests
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <b>🧠 Agentic Memory</b><br/>
-      <sub>Persistent state, episodic & semantic memory for long-horizon agents</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>🤝 Multi-Agent Systems</b><br/>
-      <sub>Coordination protocols, emergent behavior & cooperative reasoning</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>⚡ LLM Deployment at Scale</b><br/>
-      <sub>Distributed inference, MLOps pipelines & serving infrastructure</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>📊 RLHF & RLMF</b><br/>
-      <sub>Reward modelling from human & market feedback, preference learning</sub>
-    </td>
-    <td align="center">
-      <b>🔍 RAG + Knowledge Graphs</b><br/>
-      <sub>Grounding LLMs in structured & unstructured knowledge</sub>
-    </td>
-    <td align="center">
-      <b>🏗️ Agentic Architectures</b><br/>
-      <sub>Tool use, planning, reflection loops & MCP integration</sub>
-    </td>
-  </tr>
-</table>
+- **Agentic memory:** persistent state, episodic and semantic memory for long-horizon agents
+- **Multi-agent systems:** coordination protocols, emergent behaviour and cooperative reasoning
+- **LLM deployment at scale:** distributed inference, MLOps pipelines and serving infrastructure
+- **RLHF and RLMF:** reward modelling from human and market feedback, preference learning
+- **RAG and knowledge graphs:** grounding LLMs in structured and unstructured knowledge
+- **Agentic architectures:** tool use, planning, reflection loops and MCP integration
 
 ---
 
-## 📌 Projects
+## Projects
 
 <details open>
-<summary><b>🚀 Featured Work</b></summary>
+<summary><b>Featured work</b></summary>
 <br>
 
-| Project | Description | Stack | Status |
+| Project | What it does | Stack | Status |
 |---|---|---|---|
-| 🤖 **Enterprise AI System** | Modular enterprise AI system for processing multimodal data through unified ingestion and retrieval pipelines; hybrid retrieval across structured, unstructured, and visual data (vector + BM25, graph, SQL) with cross-encoder reranking; scalable, maintainable components | Python · FastAPI · Next.js · Qdrant · Neo4j · PostgreSQL · LangGraph | 🔒 Private · 🔨 In Progress |
-| 📈 **[Zeta](https://github.com/Nick-Prism/portfolio-manager)** | Distributed real-time stock market analysis; multi-agent HITL reasoning system with a council of experts for price prediction; Telegram bot for trade automation; custom MCP integration with Zerodha; RLMF for pattern recognition | Python · LangGraph · MCP · MongoDB · Docker · GCP | 🔨 In Progress |
-| 📝 **IEEE Survey Paper** | *Enterprise AI Systems: A Comprehensive Survey of Foundational Architectures, Retrieval-Augmented Generation, and Multilingual Deployment* — multi-section survey paper | Literature survey · RAG · Multilingual LLMs | 📝 Drafting |
-| 🌿 **[Plant Disease Detector](https://github.com/Nick-Prism/Plant_Disease_Detector)** | Multi-model CNN implementation for plant disease detection and classification; iterative hyperparameter tuning; 97.9% validation accuracy | TensorFlow · CNNs · Python · Streamlit | ✅ Public |
-| 🎤 **[InterviewIQ](https://github.com/Nick-Prism/InterviewIQ)** | AI-powered interview simulation with automated evaluation pipelines; scoring logic across multiple dimensions with structured feedback generation; built in a 6-hour college hackathon | Python · Streamlit · APIs | ✅ Shipped |
-| 🏗️ **[Agent Architects Studio](https://github.com/Nick-Prism/agent-architects-studio)** | Experimental multi-agent architecture studio | Python | ✅ Public |
-| 🧪 **[Research Agent (AutoGen)](https://github.com/Nick-Prism/researchagent_autogen)** | Autonomous multi-agent research pipeline using AutoGen; agent coordination and task decomposition | Python · AutoGen · LLMs | ✅ Public |
+| **Enterprise AI System** | Ingests multimodal data through one pipeline and retrieves across structured, unstructured and visual sources (vector + BM25, graph, SQL) with cross-encoder reranking | Python, FastAPI, Next.js, Qdrant, Neo4j, PostgreSQL, LangGraph | In progress, private |
+| **[Campus Sync](https://campussync-og.vercel.app)** | Club events for colleges, from the first poster to the last certificate: swipe-deck discovery, rotating QR tickets, offline gate check-in and certificates. Serves BMSCE and RVCE | React, Vite, Express, Prisma, PostgreSQL | Live, private repo |
+| **Enterprise AI survey** | *Enterprise AI Systems: A Comprehensive Survey of Foundational Architectures, Retrieval-Augmented Generation, and Multilingual Deployment*, plus a companion research paper | Literature survey, RAG, multilingual LLMs | Written, preparing for submission |
+| **[Zeta](https://github.com/Nick-Prism/portfolio-manager)** | Reviews an Indian stock portfolio every 30 minutes in market hours: five agents (technical, fundamental, sentiment, risk, arbitrage), a bull/bear debate and an orchestrator, with approve/reject in Telegram and GTT orders placed on Zerodha | Python, LangGraph, MCP, MongoDB, Docker | Paused |
+| **[Plant Disease Detector](https://github.com/Nick-Prism/Plant_Disease_Detector)** | CNN models that classify 38 leaf diseases and suggest treatment, tuned to 97.9% validation accuracy | TensorFlow, Python, Streamlit | Public |
+| **[InterviewIQ](https://github.com/Nick-Prism/InterviewIQ)** | Mock interviews tailored to a job description, scored across several dimensions with structured feedback. Built in a 6-hour college hackathon | Python, Streamlit, Gemini | Shipped |
+| **[Agent Architects Studio](https://github.com/Nick-Prism/agent-architects-studio)** | Marketplace for browsing, submitting and deploying AI agents | React, TypeScript, Flask, Supabase | Public |
+| **[Research Agent](https://github.com/Nick-Prism/researchagent_autogen)** | Fetches papers on a topic from arXiv and has AutoGen agents summarise each one with its pros and cons | Python, AutoGen, Streamlit | Public |
+
 </details>
 
 <details>
-<summary><b>💼 Professional Experience</b></summary>
+<summary><b>Experience</b></summary>
 <br>
 
-**AI Intern — QuickInsights.ai** *(Nov 2025 – May 2026 · Remote)*
-- Implemented Multi-Agent LangGraph pipeline to convert Natural Language to BigQuery for Dashboard and Report Generation
+**AI Intern, QuickInsights.ai** (Nov 2025 to May 2026, remote)
+- Built a multi-agent LangGraph pipeline that turns natural-language questions into BigQuery for dashboards and reports
 - Built data processing pipelines for large-scale performance analysis on cloud infrastructure
-- Designed AI workflows that automated parts of the system, cutting manual effort by **~45%**
+- Designed AI workflows that automated parts of the system, cutting manual effort by about 45%
 
-**R&D Intern — Samsung R&D Institute India (Samsung PRISM)** *(Jul 2025 – Mar 2026 · Bengaluru)*
-- Built a rich labelled dataset of **10K+ webpages and articles** for content extraction
-- Trained an **XGBoost model** for node detection and classification with Random Forest ensembling
-- Followed an iterative approach for model optimization, improving classification logic
-- Bundled the project as a browser extension with cascading 3-tier logic; built a reader mode outperforming existing solutions
+**R&D Intern, Samsung R&D Institute India (Samsung PRISM)** (Jul 2025 to Mar 2026, Bengaluru)
+- Built a labelled dataset of 10K+ webpages and articles for content extraction
+- Trained an XGBoost model for node detection and classification, ensembled with a random forest
+- Shipped it as a browser extension with cascading 3-tier logic and a reader mode
 
 </details>
 
 ---
 
-## 🏆 Certifications & Achievements
+## Certifications and achievements
 
-- 🎖️ **Oracle Generative AI Professional** — Oracle (Aug 2025)
-- 🤖 **Applied Generative AI** — Infosys Springboard (Jan 2025)
-- 🧠 **AI-first Software Engineering** — Infosys Springboard (Jan 2025)
-- 💬 **Introduction to NLP** — Infosys Springboard (Nov 2025)
-- 🔧 **Prompt Engineering** — Infosys Springboard (Jan 2025)
-- ☁️ **Google Cloud Skills Boost** Badges (2024)
-- 🥇 Quarter Finalist — **CodeSphere** National Level Codeathon @ BMSCE
-- 🥇 Quarter Finalist — **Xcel Hackathon** @ BMSCE
-
----
-
-## 🌱 Currently Exploring
-
-```
-[ ████████░░ ] Agentic Memory Systems & Long-horizon Planning
-[ ███████░░░ ] RLHF / RLMF — Reward Modelling from Human & Market Feedback
-[ ██████░░░░ ] Distributed LLM Inference & Serving at Scale
-[ █████░░░░░ ] MCP Protocol & Tool-augmented Agent Design
-```
+- **Introduction to NLP**, Infosys Springboard (Nov 2025)
+- **Oracle Generative AI Professional**, Oracle (Aug 2025)
+- **Applied Generative AI**, Infosys Springboard (Jan 2025)
+- **AI-first Software Engineering**, Infosys Springboard (Jan 2025)
+- **Prompt Engineering**, Infosys Springboard (Jan 2025)
+- **Google Cloud Skills Boost** badges (2024)
+- Quarter finalist, **CodeSphere** national codeathon at BMSCE
+- Quarter finalist, **Xcel Hackathon** at BMSCE
 
 ---
 
-## 🐍 Contribution Graph
+## Currently exploring
+
+- Agentic memory systems and long-horizon planning
+- Reward modelling from human and market feedback (RLHF / RLMF)
+- Distributed LLM inference and serving at scale
+- MCP and tool-augmented agent design
+
+---
+
+## Contribution graph
 
 <div align="center">
   <picture>
@@ -233,26 +121,6 @@ alok = {
 
 ---
 
-## 📬 Find Me
+## Contact
 
-<p align="center">
-  <a href="https://github.com/Nick-Prism">
-    <img src="https://img.shields.io/badge/GitHub-Nick--Prism-1a3a5c?style=for-the-badge&labelColor=161b22&logo=github&logoColor=ffffff" alt="GitHub"/>
-  </a>
-  <a href="mailto:alok.cs23@bmsce.ac.in">
-    <img src="https://img.shields.io/badge/Email-alok.cs23%40bmsce.ac.in-1a3a5c?style=for-the-badge&labelColor=161b22&logo=gmail&logoColor=ffffff" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/alok-aeri-b3b1122b5/">
-    <img src="https://img.shields.io/badge/LinkedIn-Alok_Aeri-1a3a5c?style=for-the-badge&labelColor=161b22&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzM3OEZFOSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=ffffff" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0d1117&height=100&section=footer" width="100%" alt=""/>
-</div>
-
-<div align="center">
-  <sub><i>"Build systems that learn. Learn systems that matter."</i></sub>
-</div>
+[Email](mailto:alok.cs23@bmsce.ac.in) · [LinkedIn](https://www.linkedin.com/in/alok-aeri-b3b1122b5/) · [GitHub](https://github.com/Nick-Prism)
