@@ -42,7 +42,7 @@ name_cells = []
 for y in range(ROWS):
     for x in range(COLS):
         v = (px[x, y] / 255) ** 0.6   # lift mid-tones so strokes read as solid
-        if v > 0.08:
+        if v > 0.3:
             final[y][x] = RAMP[min(len(RAMP) - 1, 1 + int(v * (len(RAMP) - 1)))]
             name_cells.append((x, y))
 
